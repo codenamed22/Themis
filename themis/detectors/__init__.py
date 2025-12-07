@@ -1,0 +1,2 @@
+"""Plagiarism detection modules"""
+

@@ -1,0 +1,21 @@
+# Core dependencies
+copydetect>=0.4.0
+tree-sitter>=0.20.0
+sentence-transformers>=2.0
+faiss-cpu>=1.7.0
+rich>=13.0
+click>=8.0
+beautifulsoup4>=4.12
+httpx>=0.25
+numpy>=1.24.0
+torch>=2.0.0
+lxml>=4.9.0
+
+# Optional for better HTML parsing
+html5lib>=1.1
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.0.0
+ruff>=0.1.0
+

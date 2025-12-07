@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite3
+
+# FAISS indices
+*.index
+*.faiss
+
+# Reports
+reports/
+*.html
+
+# Examples and sample submissions (exclude all example code/data files)
+examples/**/*.cpp
+examples/**/*.c
+examples/**/*.java
+examples/**/*.py
+examples/**/*.js
+examples/**/*.txt
+examples/**/plagiarism_report*.html
+examples/attachments/
+
+# Keep example documentation
+!examples/README.md
+!examples/**/README.md
+
+# Other sample/submission directories
+samples/
+submissions/
+test_submissions/
+
+# OS
+.DS_Store
+Thumbs.db
+IMPLEMENTATION_SUMMARY.md
